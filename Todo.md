@@ -1,0 +1,6 @@
+- recent posts
+- revise pricing?? - £30, £35, £40
+- tutors have enhanced DBS clearance (CRB)
+- location of tutoring
+  - tutee to tutor?
+  - if in tutees home, safty for tutor
